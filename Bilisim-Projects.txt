@@ -1,12 +1,12 @@
 Can you make me tech stack for my cv , name can be  cv + bilisim + date  md file. 
 Use this project; 
 
-C:\WORKSPACE\erp-plus , 
-C:\WORKSPACE\AI\erpLlm , 
-C:\WORKSPACE\erp-git-maven , 
-C:\WORKSPACE\erp-condoctor,
-C:\WORKSPACE\deskiq,
 C:\WORKSPACE\erpagent,
+C:\WORKSPACE\erp-mcp-server,
+C:\WORKSPACE\erp-plus , 
+C:\WORKSPACE\deskiq,
+C:\WORKSPACE\erp-ai, 
+C:\WORKSPACE\erp-git-maven , 
 C:\JAVAKAYNAK\mdepo-git , 
 C:\JAVAKAYNAK\mvardiya-git , 
 C:\WORKSPACE\akillimobilsaha,
